@@ -507,6 +507,7 @@
 #### 笔记
 
 * [Quiver](http://happenapps.com/#quiver) - 程序猿的笔记本。
+* [ReMynd](https://remyndai.com/) - macOS 应用，为你和你的 AI agents 提供本地的电脑记忆，支持本地音频转录，默认存储在你的电脑上，免费版支持 MCP。
 * [有道云笔记](http://note.youdao.com/) - 支持多目录，Markdown，iWork/Office预览。![Freeware][Freeware Icon]
 * [为知笔记](http://www.wiz.cn/download.html) - 支持Markdown，搜集整理图片链接导入文档。![Freeware][Freeware Icon]
 * [leanote](http://app.leanote.com) - 支持Markdown的一款开源笔记软件，支持直接成为个人博客。[![Open-Source Software][OSS Icon]](https://github.com/leanote/leanote) ![Freeware][Freeware Icon]
